@@ -44,14 +44,14 @@ const temas = [
   {
     slug: "sql-accion",
     titulo: "Consultas SQL de acción",
+  },
+  {
+    slug: "sql-agrupaciones-relaciones",
+    titulo: "Consultas SQL con agrupaciones y relaciones",
   }, {
     slug: "examen",
     titulo: "Examen integrador",
   },/*
-  {
-    slug: "sql-agrupaciones-relaciones",
-    titulo: "Consultas SQL con agrupaciones y relaciones",
-  },
   {
     slug: "integracion-programacion",
     titulo: "Integración de programación en Access",
