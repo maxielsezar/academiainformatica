@@ -44,6 +44,9 @@ const temas = [
   {
     slug: "sql-accion",
     titulo: "Consultas SQL de acción",
+  }, {
+    slug: "examen",
+    titulo: "Examen integrador",
   },/*
   {
     slug: "sql-agrupaciones-relaciones",
@@ -53,10 +56,7 @@ const temas = [
     slug: "integracion-programacion",
     titulo: "Integración de programación en Access",
   },
-  {
-    slug: "examen",
-    titulo: "Examen integrador",
-  },*/
+ */
 ];
 
 export default function Modulo4Layout({
